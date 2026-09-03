@@ -1,11 +1,9 @@
 node_modules/
 dist/
-.env
 .pytest_cache/
 __pycache__/
 *.pyc
 venv/
-.env.*
 !.env.example
 build/
 .next/
@@ -38,3 +36,4 @@ menta-link/backend/migracion_mentalink.sql
 menta-link/backend/estructura_mentalink.sql
 menta-link/backend/insert_assessments.sql
 menta-link/backend/insert_assessments_fixed.sql
+config.bat
