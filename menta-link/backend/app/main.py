@@ -129,6 +129,8 @@ async def root():
 async def health_check():
     try:
         from sqlalchemy import text
+import utils.transport
+import utils.session
         db = SessionLocal()
         db.execute(text("SELECT 1"))
         db.close()
